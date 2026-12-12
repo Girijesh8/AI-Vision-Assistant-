@@ -1,0 +1,6 @@
+{
+  "name": "AI Vision Assistant",
+  "description": "Smart object recognition, OCR book reading, hazard awareness, and voice assistance for the visually impaired.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
